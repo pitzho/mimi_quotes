@@ -16,7 +16,7 @@ Replace the stock Onion OS firmware version (shown at boot) with a random quote 
 
 ## How It Works
 
-On every boot, Onion OS runs all scripts in .tmp_update/startup/.
+On every boot, Onion OS runs all scripts in `.tmp_update/startup`.
 This script reads `quotes.txt`, counts valid lines, selects one randomly, and writes it to `version.txt`.
 The boot screen reads `version.txt` and displays its content as the firmware version.
 
