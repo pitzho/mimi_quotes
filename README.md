@@ -1,4 +1,4 @@
-# Onion OS Quote Randomizer
+# Onion OS boot screen quote randomizer
 
 Replace the stock Onion OS firmware version (shown at boot) with a random quote from a custom list. Each reboot gives you a random quote from your list.
 
