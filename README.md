@@ -10,7 +10,7 @@ Replace the stock Onion OS firmware version (shown at boot) with a random quote 
   
 2. **Place the script**  
    - Copy `update_quote.sh` to `.tmp_update/startup/`.  
-   - Make it executable (if needed) via Terminal (st) on Miyoo Mini: `chmod +x update_quote.sh`.
+   - Make it executable (if needed) via Terminal (st) on Miyoo Mini: `chmod +x /mnt/SDCARD/.tmp_update/startup/update_quote.sh`.
 
 3. **Reboot** – the next time your device starts, the version number will be replaced by a random quote.
 
